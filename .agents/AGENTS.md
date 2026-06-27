@@ -8,7 +8,7 @@ This file defines the project-scoped rules, style guidelines, and behavioral con
 - **Language & Style**: 
   - Prefer TypeScript/JavaScript for web applications.
   - Follow ESLint and Prettier configurations when present.
-- **Commit Guidelines**: Use clear, descriptive commit messages (e.g., following Conventional Commits format like `feat: add new feature` or `fix: resolve bug`).
+- **Commit Guidelines**: Use clear, descriptive commit messages (e.g., following Conventional Commits format like `feat: add new feature` or `fix: resolve bug`). **IMPORTANT**: Before making any git commits or pushing to remote, the agent MUST ask the user for explicit authorization.
 - **Clean Git History**: Avoid committing unnecessary files, temporary scratch files, or environment files (`.env`). Keep `.gitignore` updated.
 
 ## Technology Stack
