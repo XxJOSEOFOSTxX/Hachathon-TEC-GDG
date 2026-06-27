@@ -16,3 +16,9 @@ This file defines the project-scoped rules, style guidelines, and behavioral con
 - **Frontend**: React (Vite / Next.js) or standard HTML/CSS/JS.
 - **Styling**: Prefer vanilla CSS or TailwindCSS as configured/requested.
 - **Backend**: Node.js / Express or Python as needed.
+
+## Running the Application
+
+To pull the latest code and launch the Flutter web application:
+- Execute the script `run.bat` located at the root of the workspace.
+- This script temporarily updates the `PATH` with Git and Flutter paths, pulls changes from `origin main`, and runs `flutter run -d chrome`.
