@@ -1,0 +1,18 @@
+# Workspace Customizations & Rules
+
+This file defines the project-scoped rules, style guidelines, and behavioral constraints for AI agents working on the **Hachathon-TEC-GDG** repository.
+
+## General Guidelines
+
+- **Code Quality**: Ensure all code is clean, well-commented, and follows modern best practices.
+- **Language & Style**: 
+  - Prefer TypeScript/JavaScript for web applications.
+  - Follow ESLint and Prettier configurations when present.
+- **Commit Guidelines**: Use clear, descriptive commit messages (e.g., following Conventional Commits format like `feat: add new feature` or `fix: resolve bug`).
+- **Clean Git History**: Avoid committing unnecessary files, temporary scratch files, or environment files (`.env`). Keep `.gitignore` updated.
+
+## Technology Stack
+
+- **Frontend**: React (Vite / Next.js) or standard HTML/CSS/JS.
+- **Styling**: Prefer vanilla CSS or TailwindCSS as configured/requested.
+- **Backend**: Node.js / Express or Python as needed.
